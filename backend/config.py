@@ -33,7 +33,7 @@ COUNCIL_MODELS = [
 # Chairman model - synthesizes final response
 # NOTE: This is a fallback value. Primary default is in backend/models.py
 # and can be configured per-conversation through the UI.
-CHAIRMAN_MODEL = "openai/gpt-5-mini"
+CHAIRMAN_MODEL = "openai/gpt-6-luna"
 
 # OpenRouter API endpoint
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
